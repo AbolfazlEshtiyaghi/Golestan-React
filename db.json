@@ -1,0 +1,8 @@
+{
+    "headerLogo":[
+        {
+            "id":1,
+            "image":"../../dist/images/logo"
+        }
+    ]
+}
